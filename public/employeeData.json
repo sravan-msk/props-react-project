@@ -1,0 +1,146 @@
+[
+    {
+        "employeeId": "EMP001",
+        "profileUrl": "https://i.pinimg.com/1200x/2c/e3/98/2ce398b6e5a2999258f2327bbbb72a73.jpg",
+        "name": "John Doe",
+        "jobRole": "Frontend Developer",
+        "techStacks": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React"
+        ],
+        "about": "Passionate frontend developer with 3+ years of experience building responsive web applications."
+    },
+    {
+        "employeeId": "EMP002",
+        "profileUrl": "https://i.pinimg.com/736x/56/94/e1/5694e173bb4a740507c234167c609479.jpg",
+        "name": "Jane Smith",
+        "jobRole": "Backend Developer",
+        "techStacks": [
+            "Node.js",
+            "Express",
+            "MongoDB"
+        ],
+        "about": "Backend engineer focused on building scalable APIs and server-side applications."
+    },
+    {
+        "employeeId": "EMP003",
+        "profileUrl": "https://i.pinimg.com/1200x/2b/b6/3e/2bb63eb96b47d44977cf2ba77145f127.jpg",
+        "name": "Rahul Verma",
+        "jobRole": "Full Stack Developer",
+        "techStacks": [
+            "React",
+            "Node.js",
+            "MySQL"
+        ],
+        "about": "Experienced full stack developer skilled in both frontend and backend technologies."
+    },
+    {
+        "employeeId": "EMP004",
+        "profileUrl": "https://i.pinimg.com/1200x/2f/60/f2/2f60f2c75f607e6a1b6b2beff4bcf565.jpg",
+        "name": "Anita Reddy",
+        "jobRole": "UI/UX Designer",
+        "techStacks": [
+            "Figma",
+            "Adobe XD",
+            "Sketch"
+        ],
+        "about": "Creative designer focused on delivering intuitive and engaging user experiences."
+    },
+    {
+        "employeeId": "EMP005",
+        "profileUrl": "https://i.pinimg.com/736x/8d/b6/fe/8db6fe0b07a79dbaf18feff57d077001.jpg",
+        "name": "Suresh Kumar",
+        "jobRole": "DevOps Engineer",
+        "techStacks": [
+            "AWS",
+            "Docker",
+            "Kubernetes"
+        ],
+        "about": "DevOps specialist experienced in automation and cloud infrastructure management."
+    },
+    {
+        "employeeId": "EMP006",
+        "profileUrl": "https://i.pinimg.com/736x/56/e1/b3/56e1b37c9c2e5d7b6d7de581ee653883.jpg",
+        "name": "Priya Sharma",
+        "jobRole": "Data Scientist",
+        "techStacks": [
+            "Python",
+            "Pandas",
+            "Machine Learning"
+        ],
+        "about": "Data scientist skilled in data analysis, visualization, and predictive modeling."
+    },
+    {
+        "employeeId": "EMP007",
+        "profileUrl": "https://i.pinimg.com/736x/50/1d/f1/501df15ed64623ab3b8054eb2b9bb0d0.jpg",
+        "name": "Arjun Nair",
+        "jobRole": "Mobile App Developer",
+        "techStacks": [
+            "Flutter",
+            "Dart",
+            "Firebase"
+        ],
+        "about": "Mobile developer building high-performance cross-platform applications."
+    },
+    {
+        "employeeId": "EMP008",
+        "profileUrl": "https://i.pinimg.com/736x/96/96/a8/9696a86649cd725baf776744e4f5f5f7.jpg",
+        "name": "Kavya Iyer",
+        "jobRole": "QA Engineer",
+        "techStacks": [
+            "Selenium",
+            "Jest",
+            "Automation Testing"
+        ],
+        "about": "QA engineer focused on ensuring product quality through automated testing."
+    },
+    {
+        "employeeId": "EMP009",
+        "profileUrl": "https://i.pinimg.com/736x/ca/6a/2c/ca6a2cb55e22facf888ac362fc34160f.jpg",
+        "name": "Rohit Mehta",
+        "jobRole": "Cloud Engineer",
+        "techStacks": [
+            "Azure",
+            "AWS",
+            "Terraform"
+        ],
+        "about": "Cloud engineer experienced in designing scalable and secure cloud solutions."
+    },
+    {
+        "employeeId": "EMP010",
+        "profileUrl": "https://i.pinimg.com/1200x/2c/20/7d/2c207d633661dd5820701adaf6c70191.jpg",
+        "name": "Neha Gupta",
+        "jobRole": "Product Manager",
+        "techStacks": [
+            "Agile",
+            "Scrum",
+            "Product Strategy"
+        ],
+        "about": "Product manager driving product vision and delivering customer-focused solutions."
+    },
+    {
+        "employeeId": "EMP011",
+        "profileUrl": "https://i.pinimg.com/1200x/05/e4/5f/05e45ff5a79627593870ae0a2acf38f9.jpg",
+        "name": "Vikram Singh",
+        "jobRole": "Cybersecurity Analyst",
+        "techStacks": [
+            "Network Security",
+            "Ethical Hacking"
+        ],
+        "about": "Cybersecurity expert dedicated to protecting systems and data from threats."
+    },
+    {
+        "employeeId": "EMP012",
+        "profileUrl": "https://i.pinimg.com/736x/04/20/da/0420da8ab5c8cb08a88371beeeec5ac5.jpg",
+        "name": "Pooja Das",
+        "jobRole": "AI Engineer",
+        "techStacks": [
+            "Python",
+            "TensorFlow",
+            "Deep Learning"
+        ],
+        "about": "AI engineer specializing in building intelligent systems and deep learning models."
+    }
+]
